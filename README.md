@@ -2,24 +2,7 @@
 
 使用 Docker 容器提供隔离的 Node.js 环境，通过 `npx skills` CLI 统一管理 opencode（需安装在宿主机）的全局 SKILL。
 
-## 目录结构
-
-```
-~/projects/skills-manager/
-├── Dockerfile
-├── docker-compose.yml
-├── run.sh
-└── README.md
-```
-
 ## 快速开始
-
-### 构建和启动容器
-
-```bash
-cd ~/projects/skills-manager
-./run.sh build
-```
 
 ### 技能管理
 
