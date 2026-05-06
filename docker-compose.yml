@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  skills-manager:
+    build:
+      context: .
+    image: skills-manager:latest
+    container_name: skills-manager
+    user: "${HOST_UID}:${HOST_GID}"
+    network_mode: "host"
+    volumes:
+      - ~/.agents:/home/opencode/.agents
+    environment:
+      - NPM_CONFIG_REGISTRY=https://registry.npmmirror.com
+      - HTTP_PROXY=http://YOUR_PROXY_HOST:YOUR_PROXY_PORT
+      - HTTPS_PROXY=http://YOUR_PROXY_HOST:YOUR_PROXY_PORT
+    stdin_open: true
+    tty: true
