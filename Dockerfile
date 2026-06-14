@@ -7,7 +7,7 @@ RUN apt-get update && apt-get install -y git && rm -rf /var/lib/apt/lists/*
 ENV HOME=/home/opencode
 
 # 全局安装 skills
-RUN npm install -g skills
+RUN npm install -g skills && rm -rf /home/opencode/.npm /root/.npm
 
 ENV TZ=Asia/Shanghai
 ENV NPM_CONFIG_REGISTRY=https://registry.npmmirror.com
